@@ -1,0 +1,4 @@
+node_modules/
+mlm.db
+npm-debug.log
+.env
